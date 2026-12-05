@@ -1,0 +1,191 @@
+====================== T-STEP ZERO ======================
+REG_SEL    = 0b0000
+REG_OP     = 0b11
+ALU_OP     = 0b111
+MEM_OP     = 0b00
+ADDR_SRC   = 0b00
+INC/DEC    = 0b11
+STEP_RESET = 0b0
+
+Saves opcode to internal instruction register (IR)
+
+====================== T-STEP ONE =======================
+nop:
+    REG_SEL    = 0b0000
+    REG_OP     = 0b11
+    ALU_OP     = 0b111
+    MEM_OP     = 0b11
+    ADDR_SRC   = 0b11
+    INC/DEC    = 0b10
+    STEP_RESET = 0b1
+
+mov (source=register):
+    REG_SEL    = 0b0000
+    REG_OP     = 0b11
+    ALU_OP     = 0b111
+    MEM_OP     = 0b11
+    ADDR_SRC   = 0b00
+    INC/DEC    = 0b10
+    STEP_RESET = 0b0
+
+mov (source=8bit immediate):
+    REG_SEL    = 0b0000
+    REG_OP     = 0b11
+    ALU_OP     = 0b111
+    MEM_OP     = 0b11
+    ADDR_SRC   = 0b00
+    INC/DEC    = 0b10
+    STEP_RESET = 0b0
+
+lda:
+    REG_SEL    = 0b0000
+    REG_OP     = 0b11
+    ALU_OP     = 0b111
+    MEM_OP     = 0b11
+    ADDR_SRC   = 0b00
+    INC/DEC    = 0b10
+    STEP_RESET = 0b0
+
+stb (source=register):
+    REG_SEL    = 0b0000
+    REG_OP     = 0b11
+    ALU_OP     = 0b111
+    MEM_OP     = 0b11
+    ADDR_SRC   = 0b00
+    INC/DEC    = 0b10
+    STEP_RESET = 0b0
+
+stb (source=8bit immediate):
+    REG_SEL    = 0b0000
+    REG_OP     = 0b11
+    ALU_OP     = 0b111
+    MEM_OP     = 0b11
+    ADDR_SRC   = 0b00
+    INC/DEC    = 0b10
+    STEP_RESET = 0b0
+
+ldb:
+    REG_SEL    = 0b0000
+    REG_OP     = 0b11
+    ALU_OP     = 0b111
+    MEM_OP     = 0b11
+    ADDR_SRC   = 0b00
+    INC/DEC    = 0b10
+    STEP_RESET = 0b0
+
+push (source=register):
+    REG_SEL    = 0b0000
+    REG_OP     = 0b11
+    ALU_OP     = 0b111
+    MEM_OP     = 0b11
+    ADDR_SRC   = 0b00
+    INC/DEC    = 0b10
+    STEP_RESET = 0b0
+
+push (source=8bit immediate):
+    REG_SEL    = 0b0000
+    REG_OP     = 0b11
+    ALU_OP     = 0b111
+    MEM_OP     = 0b11
+    ADDR_SRC   = 0b00
+    INC/DEC    = 0b10
+    STEP_RESET = 0b0
+
+pop:
+    REG_SEL    = 0b0000
+    REG_OP     = 0b11
+    ALU_OP     = 0b111
+    MEM_OP     = 0b11
+    ADDR_SRC   = 0b00
+    INC/DEC    = 0b10
+    STEP_RESET = 0b0
+
+adc:
+    REG_SEL    = 0b0000
+    REG_OP     = 0b11
+    ALU_OP     = 0b111
+    MEM_OP     = 0b11
+    ADDR_SRC   = 0b00
+    INC/DEC    = 0b10
+    STEP_RESET = 0b0
+
+and:
+    REG_SEL    = 0b0000
+    REG_OP     = 0b11
+    ALU_OP     = 0b111
+    MEM_OP     = 0b11
+    ADDR_SRC   = 0b00
+    INC/DEC    = 0b10
+    STEP_RESET = 0b0
+
+or:
+    REG_SEL    = 0b0000
+    REG_OP     = 0b11
+    ALU_OP     = 0b111
+    MEM_OP     = 0b11
+    ADDR_SRC   = 0b00
+    INC/DEC    = 0b10
+    STEP_RESET = 0b0
+
+not:
+    REG_SEL    = 0b0000
+    REG_OP     = 0b11
+    ALU_OP     = 0b111
+    MEM_OP     = 0b11
+    ADDR_SRC   = 0b00
+    INC/DEC    = 0b10
+    STEP_RESET = 0b0
+
+cmp:
+    REG_SEL    = 0b0000
+    REG_OP     = 0b11
+    ALU_OP     = 0b111
+    MEM_OP     = 0b11
+    ADDR_SRC   = 0b00
+    INC/DEC    = 0b10
+    STEP_RESET = 0b0
+
+jmp:
+    REG_SEL    = 0b0000
+    REG_OP     = 0b11
+    ALU_OP     = 0b111
+    MEM_OP     = 0b11
+    ADDR_SRC   = 0b00
+    INC/DEC    = 0b10
+    STEP_RESET = 0b0
+
+bne:
+    REG_SEL    = 0b0000
+    REG_OP     = 0b11
+    ALU_OP     = 0b111
+    MEM_OP     = 0b11
+    ADDR_SRC   = 0b00
+    INC/DEC    = 0b10
+    STEP_RESET = 0b0
+
+bca:
+    REG_SEL    = 0b0000
+    REG_OP     = 0b11
+    ALU_OP     = 0b111
+    MEM_OP     = 0b11
+    ADDR_SRC   = 0b00
+    INC/DEC    = 0b10
+    STEP_RESET = 0b0
+
+bze:
+    REG_SEL    = 0b0000
+    REG_OP     = 0b11
+    ALU_OP     = 0b111
+    MEM_OP     = 0b11
+    ADDR_SRC   = 0b00
+    INC/DEC    = 0b10
+    STEP_RESET = 0b0
+
+hlt:
+    REG_SEL    = 0b0000
+    REG_OP     = 0b11
+    ALU_OP     = 0b111
+    MEM_OP     = 0b11
+    ADDR_SRC   = 0b00
+    INC/DEC    = 0b11
+    STEP_RESET = 0b0
