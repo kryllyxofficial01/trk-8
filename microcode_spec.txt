@@ -1,0 +1,63 @@
+
+
+Control Word:
+    - REG_SEL[0..3]  (4 bits)
+    - REG_OP[0..1]   (2 bits)
+    - ALU_OP[0..2]   (3 bits)
+    - MEM_OP[0..1]   (2 bits)
+    - ADDR_SRC[0..1] (2 bits)
+    - INC/DEC[0..1]  (2 bits)
+    - STEP_RESET     (1 bit)
+
+REG_SEL[0..3] -> 4 bit index indicating which register is being used
+    a   = 0b0000
+    b   = 0b0001
+    c   = 0b0010
+    x   = 0b0011
+    sp  = 0b0100
+    f   = 0b0101
+    al  = 0b0110
+    ah  = 0b0111
+    pcl = 0b1000
+    pch = 0b1001
+
+    default: 0b0000
+
+REG_OP[0..1] -> 2 bits indicating the register operation
+    read = 0b00
+    write = 0b10
+
+    default: 0b11 (this disables register selection)
+
+ALU_OP[0..2] -> 3 bits indicating the ALU operation
+    adc = 0b000
+    and = 0b001
+    or  = 0b010
+    not = 0b011
+    cmp = 0b100
+
+    default: 0b111 (this disables ALU operation)
+
+MEM_OP[0..1] -> 2 bits indicating the memory operation
+    read = 0b00
+    write = 0b10
+
+    default: 0b11 (this disables memory access)
+
+ADDR_SRC[0..1] -> 2 bits indicating the source of the address bus
+    program counter  = 0b00
+    address register = 0b01
+    stack pointer    = 0b10
+
+    default: 0b11 (this disables address bus access)
+
+INC/DEC[0..1] -> 2 bits indicating an increment or decrement operation
+    stack pointer increment   = 0b00
+    stack pointer decrement   = 0b01
+    program counter increment = 0b10
+
+    default: 0b11 (this disables increment/decrement behavior)
+
+STEP_RESET -> 1 bit indicating whether to continue to the next instruction
+    go to next control word = 0b0
+    go to next instruction  = 0b1
